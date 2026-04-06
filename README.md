@@ -118,3 +118,12 @@ python jarvis.py
 - Working microphone
 - Internet connection
 - Windows OS (tested on Windows)
+
+---
+
+## 👨‍💻 Author
+
+**Sanu** — CSE Student, Accurate Institute of Management and Technology, Greater Noida
+Passionate about AI, Machine Learning & Data Science
+
+[![GitHub](https://img.shields.io/badge/GitHub-sanuworks-black?logo=github)](https://github.com/sanuworks)
