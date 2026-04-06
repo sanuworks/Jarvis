@@ -76,7 +76,7 @@ jarvis/
 🔊 pyttsx3             →   Speaks responses out loud
 🧠 Groq + LLaMA 3.1    →   Powers all AI conversations
 📰 NewsAPI             →   Pulls live news headlines
-▶️  pywhatkit           →   Plays music on YouTube
+▶️ pywhatkit           →   Plays music on YouTube
 🔑 python-dotenv       →   Keeps API keys out of your code
 ```
 
